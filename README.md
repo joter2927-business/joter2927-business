@@ -1,16 +1,39 @@
-## Hi there 👋
+# <!----
+# ← Joter297 Business
 
-<!--
-**joter2927-business/joter2927-business** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+ > Local: Blockchain Education & Services -- Building toard $1M ARR
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About
+
+Joter297 Business is a blockchain education and services company focused on:
+-  **Online Courses ** - DEf), Token Economics, Blockchain Development
+- **Enterprise Training ** - Corporate blockchain workshops
+- **Consulting ** - Token design, project advisory
+- **SaasTools ** - AI-powered blockchain tools
+
+## Mission
+Democratizing blockchain knowledge and help` businesses navigate the Web3 landscape.
+
+## Services
+
+| Service| | Cescription<|
+| | Online Courses| Self-paced blockchain courses ||
+| | Enterprise Training | Custom workshops for teams| ||
+| | Consulting | Tokenomics, strategy, advisor||
+| | Tools             | A-Inhanced blockchain tools ||
+
+## Progress
+
+Important years for success
+We're just getting started! Stay tuned for updates.
+
+## Contact
+
+- Email: peterwangsinormc@gmail.com
+- GitHub: @joter297-business
+
+----
+
+Building the future of blockchain education. 
